@@ -7,6 +7,13 @@ CodeHub BD is a web development agency based in Cox's Bazar, Bangladesh. We buil
 🌐 Live site: https://codehubbd.github.io
 🌐 Website: https://codehubbd.com
 
+## Tech Stack
+
+- **Frontend:** React, Next.js, Vue
+- **Backend:** Laravel, PHP
+- **CMS & eCommerce:** WordPress, Shopify
+- **Styling:** Tailwind CSS
+
 ## Services
 
 - **Website Development** — WordPress, Shopify & Laravel solutions
